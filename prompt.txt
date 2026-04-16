@@ -1,0 +1,5 @@
+Modifications:
+
+-> i want to host this website, how can i do that?
+-> and i want the website to be responsive on mobile phones too
+-> i want to add more projects to the website, how can i do that dynamically?

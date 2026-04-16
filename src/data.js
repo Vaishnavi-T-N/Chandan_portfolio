@@ -1,0 +1,80 @@
+export const projectData = {
+    "conventional": [
+        "Ar chandan_/conventional/4031565a-392d-49ac-9844-99ed2e1f8b0d.jpg",
+        "Ar chandan_/conventional/6c58633e-da5f-4150-8c18-e916761a14d5.jpg",
+        "Ar chandan_/conventional/9c1fd06b-2cc5-4eb3-b5eb-b0794939cc40.jpg",
+        "Ar chandan_/conventional/a311b4fd-c644-485f-bc52-6ce046cc1710.jpg",
+        "Ar chandan_/conventional/b314b823-5640-4cdb-b95b-c760d4588d5b.jpg",
+        "Ar chandan_/conventional/b7c68799-4e09-4ace-a57e-0c0bd3430ae5.jpg",
+        "Ar chandan_/conventional/c0fa0fd1-c362-46f0-8bae-efa461e88e68.jpg",
+        "Ar chandan_/conventional/ca504204-fb38-4994-97f2-43d0ce143f73.jpg",
+        "Ar chandan_/conventional/IMG_6028.PNG"
+    ],
+    "Mumbai": [
+        "Ar chandan_/Mumbai/IMG_5936.PNG",
+        "Ar chandan_/Mumbai/IMG_5937.PNG",
+        "Ar chandan_/Mumbai/IMG_5938.PNG",
+        "Ar chandan_/Mumbai/IMG_5939.PNG",
+        "Ar chandan_/Mumbai/IMG_5940.PNG",
+        "Ar chandan_/Mumbai/IMG_5941.PNG",
+        "Ar chandan_/Mumbai/IMG_5942.PNG",
+        "Ar chandan_/Mumbai/IMG_5944.JPG",
+        "Ar chandan_/Mumbai/IMG_5945.JPG",
+        "Ar chandan_/Mumbai/IMG_5946.JPG",
+        "Ar chandan_/Mumbai/IMG_5947.JPG",
+        "Ar chandan_/Mumbai/IMG_5948.JPG",
+        "Ar chandan_/Mumbai/IMG_5949.JPG",
+        "Ar chandan_/Mumbai/IMG_5950.JPG",
+        "Ar chandan_/Mumbai/IMG_5951.JPG",
+        "Ar chandan_/Mumbai/IMG_5952.PNG",
+        "Ar chandan_/Mumbai/IMG_5953.PNG",
+        "Ar chandan_/Mumbai/IMG_5954.PNG",
+        "Ar chandan_/Mumbai/IMG_5955.PNG",
+        "Ar chandan_/Mumbai/IMG_5956.PNG",
+        "Ar chandan_/Mumbai/IMG_5957.PNG",
+        "Ar chandan_/Mumbai/IMG_5958.PNG"
+    ],
+    "Sarjapur": [
+        "Ar chandan_/Sarjapur/IMG_5472.JPG",
+        "Ar chandan_/Sarjapur/IMG_5480.JPG",
+        "Ar chandan_/Sarjapur/IMG_5485.JPG",
+        "Ar chandan_/Sarjapur/IMG_5722.JPG",
+        "Ar chandan_/Sarjapur/IMG_5725.JPG",
+        "Ar chandan_/Sarjapur/IMG_5727.JPG",
+        "Ar chandan_/Sarjapur/IMG_5728.JPG",
+        "Ar chandan_/Sarjapur/IMG_5729.JPG",
+        "Ar chandan_/Sarjapur/IMG_5730.JPG",
+        "Ar chandan_/Sarjapur/IMG_5731.JPG",
+        "Ar chandan_/Sarjapur/IMG_5732.JPG",
+        "Ar chandan_/Sarjapur/K 3.JPG",
+        "Ar chandan_/Sarjapur/KI 1.JPG"
+    ],
+    "thesis": [
+        "Ar chandan_/thesis/CASE STUDY SHEET 1.jpg",
+        "Ar chandan_/thesis/CASE STUDY SHEET 2.jpg",
+        "Ar chandan_/thesis/DESIGN DETAIL.jpg",
+        "Ar chandan_/thesis/DETAIL PLAN SHEET 2.jpg",
+        "Ar chandan_/thesis/DETAIL PLAN SHEET 3.jpg",
+        "Ar chandan_/thesis/e79dc3ed-c1b3-4919-aa16-79a4b2efa201.jpg",
+        "Ar chandan_/thesis/fe3dfaea-311b-4504-9852-5b98a41122ce.jpg",
+        "Ar chandan_/thesis/INTRO SHEET 1.jpg",
+        "Ar chandan_/thesis/INTRO SHEET 2.jpg",
+        "Ar chandan_/thesis/SHEET 3.jpg",
+        "Ar chandan_/thesis/SITE ANANLYSIS.jpg",
+        "Ar chandan_/thesis/SITE INTRO SHEET 1.jpg",
+        "Ar chandan_/thesis/SITE PLAN SHEET 1.jpg",
+        "Ar chandan_/thesis/STADIUM DETAIL.jpg",
+        "Ar chandan_/thesis/STADIUM PLAN SHEET 3.jpg",
+        "Ar chandan_/thesis/STANDARD.jpg",
+        "Ar chandan_/thesis/VIEWS SHEET 1.jpg",
+        "Ar chandan_/thesis/VIEWS SHEET 2.jpg"
+    ]
+};
+
+export const projectsList = [
+  { id: 'Mumbai', title: 'Eco Pavilion', thumbnail: 'Ar chandan_/Mumbai/IMG_5936.PNG' },
+  { id: 'Sarjapur', title: 'Sarjapur Retreat', thumbnail: 'Ar chandan_/Sarjapur/IMG_5472.JPG' },
+  { id: 'conventional', title: 'Urban Canopy', thumbnail: 'Ar chandan_/conventional/IMG_6028.PNG' },
+  { id: 'thesis', title: 'Botanical Concepts', thumbnail: 'Ar chandan_/thesis/DESIGN DETAIL.jpg' },
+  { id: 'Mumbai', title: 'Eco Pavilion Interiors', thumbnail: 'Ar chandan_/Mumbai/IMG_5948.JPG' }
+];
