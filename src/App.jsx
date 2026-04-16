@@ -8,7 +8,7 @@ function Home() {
       <nav className="navbar">
         <div className="nav-content">
           <div className="logo">
-            <img src="logo.jpeg" alt="Ram Architects Logo" className="logo-img" style={{ height: '80px', width: 'auto' }} />
+            <img src="/logo.jpeg" alt="Ram Architects Logo" className="logo-img" style={{ height: '80px', width: 'auto' }} />
           </div>
           <div className="nav-links">
             <a href="#work">Featured Projects</a>
@@ -22,7 +22,7 @@ function Home() {
       <main>
         <section id="hero" className="hero">
           <div className="hero-bg">
-            <img src="Ar chandan_/Mumbai/IMG_5944.JPG" alt="Building integrated with nature" />
+            <img src="/Ar chandan_/Mumbai/IMG_5944.JPG" alt="Building integrated with nature" />
           </div>
           <div className="hero-content">
             <h1>Spaces that Breathe.</h1>

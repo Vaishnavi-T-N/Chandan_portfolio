@@ -42,7 +42,7 @@ body::before {
     position: fixed;
     top: -50px; left: -50px;
     width: 600px; height: 600px;
-    background-image: url('flower.svg');
+    background-image: url('/flower.svg');
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 0.15;
@@ -54,7 +54,7 @@ body::after {
     position: fixed;
     bottom: -100px; right: -100px;
     width: 600px; height: 600px;
-    background-image: url('leaf.svg');
+    background-image: url('/leaf.svg');
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 0.12;
@@ -207,7 +207,7 @@ h1, h2, h3, h4 {
     position:absolute;
     top:0; left: 50%; width:100%; height:100%;
     transform:translateX(-50%);
-    background-image: url('flower.svg');
+    background-image: url('/flower.svg');
     background-size: 300px 300px;
     background-repeat: repeat;
     opacity: 0.04;
@@ -253,7 +253,7 @@ h2 {
     content: '';
     position: absolute;
     width: 30px; height: 30px;
-    background-image: url('leaf.svg');
+    background-image: url('/leaf.svg');
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 0.5;
