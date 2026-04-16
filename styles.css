@@ -46,7 +46,8 @@ body::before {
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 0.15;
-    z-index: -1;
+    z-index: -2;
+    pointer-events: none;
 }
 
 body::after {
@@ -58,7 +59,8 @@ body::after {
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 0.12;
-    z-index: -1;
+    z-index: -2;
+    pointer-events: none;
 }
 
 /* Typography */
@@ -73,15 +75,11 @@ h1, h2, h3, h4 {
     position: fixed;
     top: 0; width: 100%;
     z-index: 1000;
-    padding: 1.5rem 0;
     transition: all 0.4s ease;
-}
-
-.navbar.scrolled {
-    background: rgba(250, 240, 227, 0.95);
+    background: rgba(250, 240, 227, 0.97);
     backdrop-filter: blur(10px);
-    box-shadow: 0 4px 15px rgba(65, 90, 79, 0.1);
-    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(65, 90, 79, 0.1);
+    padding: 0.4rem 0; /* Much more compact header */
 }
 
 .nav-content {
@@ -138,6 +136,13 @@ h1, h2, h3, h4 {
     inset: 0;
     z-index: -1;
     background: var(--color-bg-paper);
+}
+
+.hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
 
 /* Hero image inside a framed container instead of full screen to match the clean card vibe */
@@ -227,21 +232,44 @@ h2 {
 }
 
 .masonry-grid {
-    column-count: 3;
-    column-gap: 3rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
 }
 
-@media(max-width: 1024px){ .masonry-grid { column-count: 2; } }
-@media(max-width: 768px){ .masonry-grid { column-count: 1; } }
+/* Center the last card if it's the only item on its row (desktop 3-col, 7 items → 7th is alone) */
+.masonry-item:last-child:nth-child(3n + 1) {
+    grid-column: 2 / 3;
+}
+
+@media(max-width: 1024px) {
+    .masonry-grid { grid-template-columns: repeat(2, 1fr); }
+    /* Center last card in 2-col layout if alone on its row */
+    .masonry-item:last-child:nth-child(2n + 1) {
+        grid-column: 1 / -1;
+        max-width: 50%;
+        margin: 0 auto;
+    }
+    /* Reset the 3-col centering rule */
+    .masonry-item:last-child:nth-child(3n + 1) {
+        grid-column: auto;
+    }
+}
+
+@media(max-width: 768px) {
+    .masonry-grid { grid-template-columns: 1fr; }
+    /* On mobile single-column, every card is full-width — reset ALL centering overrides */
+    .masonry-item:last-child {
+        grid-column: auto !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+    }
+}
 
 .masonry-item {
-    display: inline-block;
     width: 100%;
-    margin-bottom: 3rem;
     position: relative;
-    break-inside: avoid;
     cursor: pointer;
-    background: transparent;
     padding: 12px;
     border: 1px solid var(--color-sage);
     background-color: var(--color-bg-paper);
@@ -483,31 +511,91 @@ footer {
 .back-to-top:hover { transform: translateY(-5px); }
 
 /* Slider Overrides for Project Page */
+/* Project Slider container fits exactly to viewport so no scroll needed */
 .slider-container {
     max-width: 1200px;
-    margin: 180px auto 120px;
+    margin: 80px auto 10px;
     background: var(--color-bg-paper);
-    padding: 4rem;
+    padding: 0.75rem 1.5rem;
     border: 1px solid var(--color-sage);
     text-align: center;
     position: relative;
     z-index: 10;
+    height: calc(100vh - 100px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.back-link {
+    display: inline-block;
+    align-self: flex-start;
+    color: var(--color-sage);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-family: var(--font-body);
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+.back-link:hover {
+    color: var(--color-sage-hover);
+    text-decoration: underline;
+}
+
+#project-title {
+    margin-bottom: 0.3rem;
+    font-size: clamp(1.2rem, 2.5vw, 2rem);
 }
 
 .slider {
     border: 1px solid rgba(65, 90, 79, 0.2);
     overflow: hidden;
+    position: relative;
+    width: 100%;
+    flex: 1; /* Let flex handle height up to remaining space */
+    min-height: 0; /* Crucial for flex box sizing down */
+}
+
+.slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* ensures images are never cropped gracefully within flexbox */
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.slider img.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.slider-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.85rem;
 }
 
 .slider-btn {
-    padding: 1rem 3rem;
+    padding: 0.5rem 1.5rem;
     border: 1px solid var(--color-sage);
     background: transparent;
     color: var(--color-text);
     font-family: var(--font-body);
     text-transform: uppercase;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.15em;
+    font-size: 0.75rem;
     font-weight: 600;
+    cursor: pointer;
     transition: all 0.3s ease;
 }
 .slider-btn:hover {
@@ -533,7 +621,7 @@ footer {
         margin-left: 0;
         font-size: 0.75rem;
     }
-    .logo-img { height: 60px !important; }
+    .logo-img { height: 45px !important; }
 
     /* Layout & Spacing Defaults */
     .section-container {
@@ -576,5 +664,52 @@ footer {
     }
     footer {
         padding: 4rem 0 2rem;
+    }
+
+    /* Slider Mobile Fixes */
+    .slider-container {
+        margin: 150px auto 20px; /* Huge top margin to clear the tall wrapping navbar */
+        padding: 1rem;
+        height: auto; /* Fallback to auto on phones */
+        min-height: calc(100vh - 150px);
+    }
+    .slider {
+        aspect-ratio: 4/3;
+        flex: none;
+        height: auto;
+    }
+    .slider-controls {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    .slider-btn {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.75rem;
+    }
+
+    /* Hero Image fully visible on mobile */
+    .hero {
+        display: flex;
+        flex-direction: column;
+        height: auto; /* Stop forcing 100vh */
+        padding-top: 140px; /* Clear navbar */
+        justify-content: flex-start;
+    }
+    .hero-bg {
+        position: relative; /* Make it stack naturally as a banner */
+        width: 100%;
+        height: 40vh; /* Give the landscape image a dedicated portrait banner height */
+        z-index: 1;
+        border-radius: 8px;
+        overflow: hidden;
+        margin-bottom: 2rem;
+    }
+    .hero-bg img {
+        object-fit: cover; /* Fill the 40vh completely without strange whitespace */
+    }
+    .hero-content {
+        padding: 0 1rem 4rem;
+        position: relative;
+        z-index: 2;
     }
 }

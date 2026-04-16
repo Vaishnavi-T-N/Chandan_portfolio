@@ -8,7 +8,7 @@ function Home() {
       <nav className="navbar">
         <div className="nav-content">
           <div className="logo">
-            <img src="/logo.jpeg" alt="Ram Architects Logo" className="logo-img" style={{ height: '80px', width: 'auto' }} />
+            <img src="/logo.jpeg" alt="Ram Architects Logo" className="logo-img" style={{ height: '45px', width: 'auto' }} />
           </div>
           <div className="nav-links">
             <a href="#work">Featured Projects</a>
@@ -89,8 +89,8 @@ function Home() {
             </div>
           </div>
           <div className="footer-bottom">
-            <p>&copy; 2026 Ar. Chandan. All Rights Reserved.</p>
-            <button id="back-to-top" className="back-to-top" aria-label="Back to Top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth'})}>
+            <p>&copy; 2026 Ar. Chandan R. All Rights Reserved.</p>
+            <button id="back-to-top" className="back-to-top" aria-label="Back to Top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
               <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M12 19V5M5 12l7-7 7 7" />
               </svg>

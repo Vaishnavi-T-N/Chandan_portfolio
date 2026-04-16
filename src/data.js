@@ -68,13 +68,57 @@ export const projectData = {
         "Ar chandan_/thesis/STANDARD.jpg",
         "Ar chandan_/thesis/VIEWS SHEET 1.jpg",
         "Ar chandan_/thesis/VIEWS SHEET 2.jpg"
+    ],
+    "Executions And Elevations": [
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 211857.png",
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 211911.png",
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 211924.png",
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 211940.png",
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 212000.png",
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 212018.png",
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 212035.png",
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 212055.png",
+        "Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 212114.png"
+    ],
+    "Residences": [
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211254.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211312.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211328.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211349.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211425.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211447.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211501.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211531.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211549.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211606.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211650.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211714.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211733.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211751.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211810.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211825.png",
+        "Ar chandan_/Residences/Screenshot 2026-04-15 211841.png"
+    ],
+    "Urban Design And Studio": [
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 210942.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211004.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211023.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211039.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211054.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211114.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211137.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211158.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211219.png",
+        "Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 211240.png"
     ]
 };
 
 export const projectsList = [
-  { id: 'Mumbai', title: 'Eco Pavilion', thumbnail: 'Ar chandan_/Mumbai/IMG_5936.PNG' },
-  { id: 'Sarjapur', title: 'Sarjapur Retreat', thumbnail: 'Ar chandan_/Sarjapur/IMG_5472.JPG' },
-  { id: 'conventional', title: 'Urban Canopy', thumbnail: 'Ar chandan_/conventional/IMG_6028.PNG' },
-  { id: 'thesis', title: 'Botanical Concepts', thumbnail: 'Ar chandan_/thesis/DESIGN DETAIL.jpg' },
-  { id: 'Mumbai', title: 'Eco Pavilion Interiors', thumbnail: 'Ar chandan_/Mumbai/IMG_5948.JPG' }
+    { id: 'Mumbai', title: 'Mumbai Residence', thumbnail: 'Ar chandan_/Mumbai/IMG_5936.PNG' },
+    { id: 'Sarjapur', title: 'Sarjapur Residence', thumbnail: 'Ar chandan_/Sarjapur/IMG_5472.JPG' },
+    { id: 'conventional', title: 'Convention Hall', thumbnail: 'Ar chandan_/conventional/IMG_6028.PNG' },
+    { id: 'thesis', title: 'Thesis Project', thumbnail: 'Ar chandan_/thesis/DESIGN DETAIL.jpg' },
+    { id: 'Executions And Elevations', title: 'Executions & Elevations', thumbnail: 'Ar chandan_/Executions And Elevations/Screenshot 2026-04-15 211857.png' },
+    { id: 'Residences', title: 'Residences', thumbnail: 'Ar chandan_/Residences/Screenshot 2026-04-15 211254.png' },
+    { id: 'Urban Design And Studio', title: 'Urban Design & Studio', thumbnail: 'Ar chandan_/Urban Design And Studio/Screenshot 2026-04-15 210942.png' },
 ];

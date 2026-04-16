@@ -1,5 +1,11 @@
 Modifications:
 
--> i want to host this website, how can i do that?
--> and i want the website to be responsive on mobile phones too
--> i want to add more projects to the website, how can i do that dynamically?
+-> in the home page the, the header is transparent, and it moves along with the scroll, i want it to be fixed at the top
+
+-> the leaf svg is appearing on top of the the hero section image, it should not appear on top of image
+
+-> in the project section, upon entering the project page, the image appears with scroll bar, i want the project to fit to the screen size, instead of having to scroll to click on nect or previous or to see the the project title
+
+-> the back to portfolio button, is not alligning with the theme
+
+-> in the mobile display the hero section image is getting cropped and displayed, can we make it such that the image is displayed fully, without getting cropped
